@@ -1,6 +1,6 @@
 # JEJ - Just Enough Japanese Config
 
-Forge 1.20.1 用MOD。JEIなど「ForgeConfigSpec」を使っているMODの設定を、**完全日本語のGUI**で
+NeoForge 1.20.1 用MOD。JEIなど「ForgeConfigSpec」を使っているMODの設定を、**完全日本語のGUI**で
 一覧・編集できます。おまけでイースターエッグの **Chaosモード** 付き。
 
 ## 主な機能
